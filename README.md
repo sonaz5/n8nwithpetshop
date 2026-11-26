@@ -83,7 +83,7 @@ Internal customer records and confidential company information are not intended 
 
 The application has been deployed using **Vercel**.
 
-🔗 **Live Demo:** [Add your Vercel URL here]
+🔗 **Live Demo:** https://n8nwithpetshop.vercel.app/
 
 ## Project Goals
 
