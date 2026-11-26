@@ -101,15 +101,30 @@ This project demonstrates practical experience in:
 ---
 ## Screenshots | Ekran Görüntüleri
 
-### Telegram Bots | Telegram Botları
+<table>
+  <tr>
+    <td align="center">
+      <b>Screenshot 1</b><br>
+      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190026.png" width="400">
+    </td>
+    <td align="center">
+      <b>Screenshot 2</b><br>
+      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190040.png" width="400">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Screenshot 3</b><br>
+      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190059.png" width="400">
+    </td>
+    <td align="center">
+      <b>Screenshot 4</b><br>
+      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20191026.png" width="400">
+    </td>
+  </tr>
+</table>
 
-![Screenshot 1](images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190026.png)
 
-![Screenshot 2](images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190040.png)
-
-![Screenshot 3](images/Ekran%20g%C3%BCr%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190059.png)
-
-![Screenshot 4](images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20191026.png)
 # 🇹🇷 Türkçe
 
 ## Proje Hakkında
