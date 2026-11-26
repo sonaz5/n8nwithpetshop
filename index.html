@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rocky Petshop</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet">
+<style>
+  :root {
+    --ink:#15222b; --paper:#f4f7f6; --panel:#ffffff; --muted:#566570; --line:#dbe3e0;
+    --teal:#0f766e; --ball:#d9f04a; --hero:#0c2a28; --hero-ink:#eaf4f1; --hero-muted:#a8c4bf;
+    --ok-bg:#dff3e6; --ok:#17603a; --low-bg:#fdf0cf; --low:#7a5600; --out-bg:#fbe1de; --out:#9a2a1f;
+    --chat--color-primary:#0f766e; --chat--color-primary-shade-50:#0c5f59; --chat--color-primary-shade-100:#0a4e49;
+    --chat--header--background:#0f766e; --chat--header--color:#fff; --chat--border-radius:10px;
+    --chat--message--bot--background:#eef3f1; --chat--message--bot--color:#15222b;
+    --chat--font-family:'Figtree',system-ui,sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink:#eaf1ee; --paper:#101a20; --panel:#18252d; --muted:#9fb0ba; --line:#28363f; --teal:#5fd0c4;
+      --ok-bg:#16382a; --ok:#8fdcab; --low-bg:#3b3012; --low:#f0cf72; --out-bg:#3d1d1a; --out:#f1a59d;
+      --chat--color-primary:#14a094; --chat--message--bot--background:#26323c; --chat--message--bot--color:#eaf1ee;
+      --chat--body--background:#18252d; --chat--footer--background:#18252d;
+      --chat--input--background:#101a20; --chat--input--text-color:#eaf1ee;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Figtree',system-ui,sans-serif;line-height:1.6}
+  h1,h2,h3,.logo{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.015em}
+  .in{max-width:1120px;margin:0 auto;padding:0 24px}
+  .hero{background:var(--hero);color:var(--hero-ink);padding-top:env(safe-area-inset-top,0px)}
+  .bar{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;color:var(--hero-ink);text-decoration:none}
+  .ball{width:22px;height:22px;border-radius:50%;background:var(--ball);box-shadow:inset -4px -3px 0 rgba(0,0,0,.14)}
+  nav a{color:var(--hero-muted);text-decoration:none;margin-left:26px;font-weight:500}
+  nav a:hover{color:var(--hero-ink)}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:64px;align-items:center;padding:40px 0 72px}
+  h1{font-weight:800;font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.04;margin:0 0 22px;max-width:15ch}
+  .lead{color:var(--hero-muted);font-size:1.12rem;max-width:44ch;margin:0 0 30px}
+  .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0;padding:0;list-style:none;color:var(--hero-ink);font-weight:500}
+  .facts li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ball);margin-right:10px}
+  #n8n-chat{height:580px;border-radius:14px;overflow:hidden;background:var(--panel);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+  .setup{padding:24px;color:var(--muted)}
+  .setup code{background:var(--paper);padding:2px 6px;border-radius:4px}
+  section.blk{padding:72px 0 0}
+  h2{font-weight:800;font-size:clamp(1.6rem,3vw,2.1rem);margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 28px;max-width:56ch}
+  .tbl{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .wrapt{overflow-x:auto;border-radius:12px}
+  .tbl th{text-align:left;font-weight:600;font-size:.9rem;color:var(--muted);padding:14px 20px;border-bottom:1px solid var(--line)}
+  .tbl td{padding:16px 20px;border-bottom:1px solid var(--line)}
+  .tbl tr:last-child td{border-bottom:0}
+  .tbl td:nth-child(3),.tbl th:nth-child(3){text-align:right;font-variant-numeric:tabular-nums}
+  .pn{font-weight:600}
+  .pill{display:inline-block;padding:3px 12px;border-radius:99px;font-size:.85rem;font-weight:600}
+  .ok{background:var(--ok-bg);color:var(--ok)} .low{background:var(--low-bg);color:var(--low)} .out{background:var(--out-bg);color:var(--out)}
+  .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+  .how div{padding:26px 28px 0 0}
+  .how div+div{padding-left:28px;border-left:1px solid var(--line)}
+  h3{font-size:1.15rem;margin:0 0 8px}
+  .how p{margin:0;color:var(--muted)}
+  footer{margin-top:80px;border-top:1px solid var(--line);padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:.92rem}
+  :focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+  @media(max-width:880px){
+    .hero-grid{grid-template-columns:1fr;gap:40px;padding-bottom:48px}
+    #n8n-chat{height:70vh;min-height:460px}
+    nav{display:none}
+    .how{grid-template-columns:1fr}
+    .how div,.how div+div{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="in">
+      <div class="bar">
+        <a class="logo" href="#"><span class="ball" aria-hidden="true"></span>Rocky Petshop</a>
+        <nav><a href="#urunler">Ürünler</a><a href="#destek">Destek</a></nav>
+      </div>
+      <div class="hero-grid">
+        <div>
+          <h1>Evcil dostunuz için doğru ürün, hızlı destek.</h1>
+          <p class="lead">Asistanımız Rocky fiyatı ve stok durumunu söyler, cihazınızda bir sorun olduğunda kullanım kılavuzundan çözüm bulur.</p>
+          <ul class="facts"><li>Anlık stok bilgisi</li><li>Kılavuzdan arıza çözümü</li><li>Euro ve toplam hesabı</li></ul>
+        </div>
+        <div id="n8n-chat" aria-label="Rocky ile sohbet"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="in">
+    <section class="blk" id="urunler">
+      <h2>Ürünlerimiz</h2>
+      <p class="sub">Örnek fiyat listesi. Güncel stok için Rocky’ye sorabilirsiniz.</p>
+      <div class="wrapt"><table class="tbl">
+        <thead><tr><th>Ürün</th><th>Kategori</th><th>Fiyat</th><th>Durum</th></tr></thead>
+        <tbody>
+          <tr><td class="pn">Yetişkin Kedi Maması 2 kg</td><td>Mama</td><td>12 €</td><td><span class="pill ok">Stokta</span></td></tr>
+          <tr><td class="pn">Yavru Kedi Maması 1 kg</td><td>Mama</td><td>10 €</td><td><span class="pill ok">Stokta</span></td></tr>
+          <tr><td class="pn">Köpek Maması 5 kg</td><td>Mama</td><td>28 €</td><td><span class="pill ok">Stokta</span></td></tr>
+          <tr><td class="pn">Otomatik Su Pınarı</td><td>Aksesuar</td><td>25 €</td><td><span class="pill low">Az kaldı</span></td></tr>
+          <tr><td class="pn">Ayarlanabilir Tasma</td><td>Aksesuar</td><td>7 €</td><td><span class="pill ok">Stokta</span></td></tr>
+          <tr><td class="pn">Kedi Kumu 10 L</td><td>Hijyen</td><td>9 €</td><td><span class="pill out">Tükendi</span></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="blk" id="destek">
+      <h2>Rocky nasıl yardımcı olur?</h2>
+      <p class="sub">Sorunuzu yazın, gerisini o halleder.</p>
+      <div class="how">
+        <div><h3>Stok ve fiyat</h3><p>“Köpek maması stokta var mı?” gibi sorulara güncel tablodan cevap verir.</p></div>
+        <div><h3>Cihaz desteği</h3><p>Su pınarınız ses çıkarıyorsa kullanım kılavuzundaki adımları sizin için bulur.</p></div>
+        <div><h3>Toplam hesabı</h3><p>Birkaç ürünün toplam tutarını euro olarak hesaplar.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="in">Rocky Petshop · Bu sayfa bir ödev projesidir, ürünler ve fiyatlar örnek veridir.</div></footer>
+
+  <script type="module">
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+    
+    const WEBHOOK_URL = 'https://hamon.app.n8n.cloud/webhook/e22d4fa4-2543-482e-b4ba-83ebfe27547b/chat';
+
+    const box = document.getElementById('n8n-chat');
+    if (WEBHOOK_URL.includes('BURAYA')) {
+      box.innerHTML = '<div class="setup">Sohbet henüz bağlı değil. <code>index.html</code> içindeki <code>WEBHOOK_URL</code> değerini n8n Chat Trigger’ın Production Webhook URL’siyle değiştirin.</div>';
+    } else {
+      createChat({
+        webhookUrl: WEBHOOK_URL,
+        target: '#n8n-chat',
+        mode: 'fullscreen',
+        showWelcomeScreen: false,
+        defaultLanguage: 'en',
+        initialMessages: ['Merhaba, ben Rocky! Ürün, stok ve cihaz sorunlarında yardımcı olabilirim.'],
+        i18n: { en: {
+          title: 'Rocky',
+          subtitle: 'Mağaza asistanı',
+          footer: '',
+          getStarted: 'Yeni sohbet',
+          inputPlaceholder: 'Mesajınızı yazın...',
+          closeButtonTooltip: 'Kapat'
+        } }
+      });
+    }
+  </script>
+</body>
+</html>
