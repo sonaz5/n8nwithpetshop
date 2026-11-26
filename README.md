@@ -99,6 +99,17 @@ This project demonstrates practical experience in:
 - Web application deployment
 
 ---
+## Screenshots | Ekran Görüntüleri
+
+### Telegram Bots | Telegram Botları
+
+![Screenshot 1](Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190026.png)
+
+![Screenshot 2](Ekran%20g%C3%BCr%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190040.png)
+
+![Screenshot 3](Ekran%20g%C3%BCr%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190059.png)
+
+![Screenshot 4](Ekran%20g%C3%BCr%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20191026.png)
 
 # 🇹🇷 Türkçe
 
