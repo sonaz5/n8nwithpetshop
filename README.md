@@ -103,27 +103,22 @@ This project demonstrates practical experience in:
 
 <table>
   <tr>
-    <td align="center">
-      <b>Screenshot 1</b><br>
-      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190026.png" width="400">
+    <td width="50%">
+      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190026.png" width="100%">
     </td>
-    <td align="center">
-      <b>Screenshot 2</b><br>
-      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190040.png" width="400">
+    <td width="50%">
+      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190040.png" width="100%">
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <b>Screenshot 3</b><br>
-      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190059.png" width="400">
+    <td width="50%">
+      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190059.png" width="100%">
     </td>
-    <td align="center">
-      <b>Screenshot 4</b><br>
-      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20191026.png" width="400">
+    <td width="50%">
+      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20191026.png" width="100%">
     </td>
   </tr>
 </table>
-
 
 # 🇹🇷 Türkçe
 
