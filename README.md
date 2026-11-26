@@ -112,7 +112,7 @@ This project demonstrates practical experience in:
   </tr>
   <tr>
     <td width="50%">
-      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20190059.png" width="100%">
+      <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20223640.png" width="100%">
     </td>
     <td width="50%">
       <img src="images/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-11-26%20191026.png" width="100%">
