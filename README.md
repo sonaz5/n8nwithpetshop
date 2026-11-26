@@ -182,7 +182,7 @@ Müşteri botunun diğer müşterilere ait özel kayıtlar, cari bilgiler veya �
 
 Uygulama **Vercel** üzerinden deploy edilerek çevrimiçi erişime açılmıştır.
 
-🔗 **Canlı Demo:** [Vercel bağlantını buraya ekle]
+🔗 **Canlı Demo:** https://n8nwithpetshop.vercel.app/
 
 ## Proje ile Kazanılan Deneyimler
 
